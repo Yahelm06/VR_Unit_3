@@ -20,6 +20,5 @@ class Dart{
     this.obj.object3D.position.y += this.dy;
     this.obj.object3D.position.z += this.dz; 
 
-    //this.obj.object3D.rotation.y = this.theta - Math.PI/2;
   }
 }

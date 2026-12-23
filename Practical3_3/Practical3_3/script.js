@@ -28,6 +28,7 @@ function loop(){
   for(let block of blocks){
     if(dart && distance(block.obj,dart.obj) < 1){
       block.obj.setAttribute("opacity",0);
+      
     }
   }
   if(dart){
@@ -46,4 +47,14 @@ function distance(obj1,obj2){
 
   let d = Math.sqrt(Math.pow(x1-x2,2) + Math.pow(y1-y2,2) + Math.pow(z1-z2,2));
   return d;
+
+this.obj.addEventListener("mouseenter"),()=>{
+  this.rotate = true;
+  this.obj.setAttribute("color", "Blue");
+}
+this.obj.addEventListener("mouseleave"),()=>{
+  this.rotate = false; 
+  this.obj.setAttribute("color","red");
+}
+
 }
